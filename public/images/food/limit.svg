@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="24" y1="14" x2="612" y2="460"><stop stop-color="#f4e3df"/><stop offset="1" stop-color="#e9dde4"/></linearGradient>
+    <linearGradient id="drink" x1="412" y1="115" x2="530" y2="345"><stop stop-color="#c8694e"/><stop offset="1" stop-color="#8f3548"/></linearGradient>
+    <linearGradient id="chip" x1="108" y1="218" x2="330" y2="357"><stop stop-color="#f7d58b"/><stop offset="1" stop-color="#d9a14e"/></linearGradient>
+    <filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#633f49" flood-opacity=".16"/></filter>
+  </defs>
+  <rect width="640" height="480" rx="38" fill="url(#bg)"/>
+  <circle cx="525" cy="90" r="67" fill="#fff8eb" opacity=".55"/><circle cx="113" cy="386" r="75" fill="#e6c6c0" opacity=".55"/>
+  <g filter="url(#shadow)">
+    <path d="M93 287c26-70 93-106 175-92 59 10 92 48 86 91-6 44-53 74-128 75-75 1-143-24-133-74Z" fill="#e9d8bd"/>
+    <path d="M121 270c-17-25-5-47 19-48 23-1 33 23 18 43 23-29 49-27 55-5 6 21-14 40-42 46 36-20 58-9 58 13-1 18-30 30-59 25 27 9 34 31 15 43-20 12-48-4-61-26-17-29-19-62-3-91Z" fill="url(#chip)"/>
+    <path d="M181 239c12 7 20 17 25 30m-68 22c18-7 35-7 50-2m-32 42c17-7 33-7 49-1" stroke="#ffedbd" stroke-width="6" stroke-linecap="round"/>
+    <path d="M414 177h110l-15 191c-3 30-19 46-41 46s-38-16-41-46l-13-191Z" fill="#fff8ef"/>
+    <path d="M424 205h92l-12 153c-2 19-14 31-31 31s-28-12-31-31l-18-153Z" fill="url(#drink)"/>
+    <ellipse cx="469" cy="178" rx="56" ry="19" fill="#fff4e5"/>
+    <path d="m477 163 18-64" stroke="#d96b8a" stroke-width="13" stroke-linecap="round"/>
+    <circle cx="466" cy="246" r="17" fill="#f5bb71" opacity=".9"/><circle cx="496" cy="294" r="11" fill="#f7d89a" opacity=".8"/>
+    <path d="M233 164c-15-30-4-53 25-58 13 30 5 50-25 58Z" fill="#739265"/>
+    <path d="M258 159c15-31 39-39 66-20-20 27-43 34-66 20Z" fill="#88a278"/>
+    <path d="M325 154c7-21 26-28 44-18-11 22-25 27-44 18Z" fill="#7c9665"/>
+  </g>
+  <path d="m574 123 10 21 23 3-17 16 4 23-20-11-20 11 4-23-17-16 23-3 10-21Z" fill="#fff8ef" opacity=".8"/>
+</svg>

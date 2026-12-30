@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="45" y1="20" x2="600" y2="460"><stop stop-color="#f5eadc"/><stop offset="1" stop-color="#f1dfd4"/></linearGradient>
+    <linearGradient id="mug" x1="125" y1="185" x2="288" y2="340"><stop stop-color="#fffdf5"/><stop offset="1" stop-color="#d5b9a2"/></linearGradient>
+    <linearGradient id="tea" x1="190" y1="220" x2="360" y2="350"><stop stop-color="#d99c57"/><stop offset="1" stop-color="#a66039"/></linearGradient>
+    <filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#68472d" flood-opacity=".17"/></filter>
+  </defs>
+  <rect width="640" height="480" rx="38" fill="url(#bg)"/>
+  <circle cx="518" cy="95" r="62" fill="#fff9e9" opacity=".65"/><circle cx="111" cy="390" r="72" fill="#e4d6c6" opacity=".6"/>
+  <g filter="url(#shadow)">
+    <path d="M151 191h184l-17 176c-3 30-27 48-75 48s-72-18-75-48l-17-176Z" fill="url(#mug)"/>
+    <ellipse cx="243" cy="193" rx="92" ry="26" fill="#f9f0e2"/>
+    <ellipse cx="243" cy="195" rx="70" ry="16" fill="url(#tea)"/>
+    <path d="M331 226h34c47 0 49 75 4 93l-40 16" stroke="#d0af94" stroke-width="20" stroke-linecap="round"/>
+    <path d="M205 160c-23-27 11-38-4-65m48 64c-22-28 12-40-3-68m49 70c-21-26 13-38 0-65" stroke="#fffdf5" stroke-width="7" stroke-linecap="round" opacity=".88"/>
+    <path d="M427 269a64 64 0 1 0 128 0 64 64 0 0 0-128 0Z" fill="#f6bf55"/>
+    <path d="M491 207v124m-62-62h124m-106-44 88 88m0-88-88 88" stroke="#fff1bf" stroke-width="7" stroke-linecap="round"/>
+    <path d="M426 216c-19-28-15-51 8-68 19 25 17 48-8 68Zm34-17c5-36 28-53 61-44-11 32-32 48-61 44Z" fill="#6d9660"/>
+    <path d="M410 354c35-21 67-22 94-2-29 29-60 30-94 2Z" fill="#759b66"/>
+    <path d="M421 351c23-1 47 0 68 6" stroke="#c9dbac" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="142" cy="123" r="8" fill="#d6b17c"/><circle cx="385" cy="129" r="6" fill="#d6b17c"/><circle cx="373" cy="377" r="7" fill="#d6b17c"/>
+  </g>
+</svg>
